@@ -1,6 +1,6 @@
 Device -> PC:
 * `r` - Device ready
-* `a 1` - Activated 1 time
+* `a` - Activated 1 time
 
 PC -> Device
 * `s available` - Set status to available
